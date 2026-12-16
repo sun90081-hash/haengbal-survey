@@ -145,7 +145,7 @@ const TAIL = ['교사_최종안', '교사_메모', 'hash', 'salt'];
 
 function doGet() {
   return HtmlService.createHtmlOutputFromFile('index')
-    .setTitle('나를 소개해요 – 행발 종합 설문')
+    .setTitle('나를 소개해요')
     .addMetaTag('viewport', 'width=device-width, initial-scale=1, viewport-fit=cover');
 }
 
